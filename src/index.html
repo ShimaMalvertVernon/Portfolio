@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
   <title>Portfolio</title>
 </head>
 <body>
   <header>
-    <nav aria-label="Main navigation">
+    <nav>
       <a href="#" class="logo">Portfolio</a>
       <ul>
         <li><a href="#about">About</a></li>
@@ -18,34 +19,37 @@
   </header>
 
   <main>
-    <section id="hero">
-      <p>Hello, I'm</p>
-      <h1>Vernon Shima Malvert
-        <span class="jp-shadow" aria-hidden="true">ヴァーノン・嶋・マルヴェール</span>
-      </h1>
-      <p>Final-year high school student in France, specializing in Mathematics and Computer Science (NSI)</p>
-      <a href="#projects">View my work</a>
+    <section id="intro">
+        <p>Hello, I'm</p>
+        <h1>Vernon Shima Malvert
+            <span class="jp-shadow" aria-hidden="true">ヴァーノン・嶋マルヴェール</span>
+        </h1>
+        <p>Final-year high school student in France, specializing in Mathematics and Computer Science (NSI)</p>
+        <div id="'intro-links">
+            <a href="#projects">View my work</a>
+            <a href="https://github.com/ShimaMalvertVernon">GitHub Profile</a>
+        </div>
     </section>
 
     <section id="about">
-      <h2>About</h2>
-      <p>Write a brief overview of your background, skills, and interests.</p>
+        <h2>About</h2>
+        <p>Write a brief overview of your background, skills, and interests.</p>
     </section>
 
     <section id="projects">
-      <h2>Projects</h2>
-      <article>
-        <h3>Project One</h3>
-        <p>Project description goes here.</p>
-      </article>
-      <article>
-        <h3>Project Two</h3>
-        <p>Project description goes here.</p>
-      </article>
-      <article>
-        <h3>Project Three</h3>
-        <p>Project description goes here.</p>
-      </article>
+        <h2>Projects</h2>
+        <article class="project_card">
+            <h3>Project One</h3>
+            <p>Project description goes here.</p>
+        </article>
+        <article class="project_card">
+            <h3>Project Two</h3>
+            <p>Project description goes here.</p>
+        </article>
+        <article class="project_card">
+            <h3>Project Three</h3>
+            <p>Project description goes here.</p>
+        </article>
     </section>
 
     <section id="contact">
